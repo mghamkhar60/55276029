@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10182c"><meta name="description" content="بارسا لایو؛ مسابقات، نتایج، آمار و بازیکنان بارسلونا">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>بارسا لایو | Barcelona</title>
+</head>
+<body>
+<header class="top">
+ <div class="brand"><div class="crest">FCB</div><div><b>بارسا لایو</b><small>همه‌چیز درباره تیم مردان بارسلونا</small></div></div>
+ <button id="refresh" class="iconbtn" aria-label="تازه‌سازی">⟳</button>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><span class="eyebrow">MES QUE UN CLUB</span><h1>خانه‌ی هواداران<br><em>بارسلونا</em></h1><p>نتایج، برنامه مسابقات، آمار و ترکیب تیم؛ یک‌جا و آنلاین.</p></div>
+ <div class="hero-ball">⚽</div>
+</section>
+<section class="stats">
+ <div class="stat"><small>کل بازی‌ها</small><b id="games">—</b></div><div class="stat win"><small>برد</small><b id="wins">—</b></div><div class="stat loss"><small>باخت</small><b id="losses">—</b></div><div class="stat"><small>مساوی</small><b id="draws">—</b></div>
+</section>
+<nav class="tabs">
+ <button class="tab active" data-tab="matches">مسابقات</button><button class="tab" data-tab="squad">بازیکنان</button><button class="tab" data-tab="live">پخش زنده</button>
+</nav>
+<section id="matches" class="panel active">
+ <div class="sectionhead"><div><h2>مسابقات بارسا</h2><p>نتایج گذشته و بازی‌های پیش‌رو</p></div><span id="status" class="pill">در حال دریافت…</span></div>
+ <input id="search" class="search" placeholder="جستجو: نام حریف، بازیکن یا تاریخ مسابقه…">
+ <div class="filters"><button class="filter selected" data-filter="all">همه</button><button class="filter" data-filter="win">بردها</button><button class="filter" data-filter="loss">باخت‌ها</button><button class="filter" data-filter="draw">مساوی‌ها</button><button class="filter" data-filter="upcoming">آینده</button></div>
+ <div id="matchlist" class="matchlist"><div class="loading">در حال بارگذاری مسابقات…</div></div>
+ <button id="more" class="more" hidden>نمایش بازی‌های بیشتر</button>
+</section>
+<section id="squad" class="panel">
+ <div class="sectionhead"><div><h2>بازیکنان تیم مردان</h2><p>فهرست بازیکنان و پُست بازی</p></div></div>
+ <input id="playerSearch" class="search" placeholder="جستجوی نام بازیکن…">
+ <div id="roster" class="roster"><div class="loading">در حال دریافت فهرست بازیکنان…</div></div>
+</section>
+<section id="live" class="panel">
+ <div class="sectionhead"><div><h2>مرکز بازی زنده</h2><p>بازی‌های در حال برگزاری بارسلونا</p></div><span class="livepill">● LIVE</span></div>
+ <div id="livebox" class="livebox"><div class="loading">در حال بررسی مسابقات زنده…</div></div>
+ <div class="watch"><div class="watchicon">▶</div><div><b>تماشای قانونی مسابقه</b><p>پخش کامل مسابقات فقط از شبکه‌ها و سرویس‌های دارای حق پخش امکان‌پذیر است.</p><a href="https://www.fcbarcelona.com/en/club/culers/fans" target="_blank" rel="noopener">ورود به وب‌سایت رسمی بارسلونا ↗</a></div></div>
+</section>
+</main>
+<footer>اطلاعات مسابقات و بازیکنان با اتصال اینترنت دریافت می‌شود. منبع داده: ESPN API؛ ممکن است پوشش برخی رقابت‌ها یا فصل‌های قدیمی کامل نباشد.</footer>
+<script src="app.js"></script>
+</body></html>
